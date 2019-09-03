@@ -24,6 +24,7 @@ e.g:
       Temporal interval = 0
   ```
 3. Forming contexts as sentences of word arrays for each feature
+
 **feature**
 ```
    feature1: [[context1_word1, context1_word2], [context2_word1, context2_word2]]
