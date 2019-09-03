@@ -36,3 +36,17 @@ e.g:
       [[context1_word1, context1_word2], [context2_word1, context2_word2]] // feature2
    ]
 ```
+
+### Prepare Data: feature and neighbors:
+1. Define **WINDOW_SIZE** - the amount of nearest words for the particular feature
+e.g: ```WINDOW_SIZE = 2```
+2. Form data array: finding by 2 neigbour(2 left, 2 right) from sentences array for particular word from words array
+   for idx, word in enumerate(sentence):
+
+   data = [[word, neighbor]]
+
+3. Form table
+forming table of data[rows x cols] e.g:
+      input(word) label(neighbor)
+0     Department    Computer
+1     Department    Science
