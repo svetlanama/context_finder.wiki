@@ -23,11 +23,12 @@ e.g:
   ```
       Temporal interval = 0
   ```
-3 Forming contexts as a sentences of word arrays for each feature
+3. Forming contexts as sentences of word arrays for each feature
+**feature**
 ```
    feature1: [[context1_word1, context1_word2], [context2_word1, context2_word2]]
 ```
-   sentences = all contexts of all features in 1 big array
+**sentences** = all contexts of all features gathered in 1 big array
 ```
    [ 
       [[context1_word1, context1_word2], [context2_word1, context2_word2]] // feature1
