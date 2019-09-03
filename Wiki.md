@@ -3,8 +3,9 @@
 2. Retreive contexts for the particular feature
 3. Remove stop words
 4. Define phrases in this context (using TextBlob) and replace to ```'_'``` 
+e.g:
 ```
-e.g: temporal interval => temporal_interval
+ temporal interval => temporal_interval
 ```
 5. The app returns the array of objects
 ````
@@ -17,9 +18,9 @@ e.g: temporal interval => temporal_interval
 ### Prepare  words and related context arrays:
 1. Grab all words from contexts to 1 big array
 2. Perform word (Encoding): means represent word as int,
-  For this reason we are taking the word ```index``` during the enumaration
+   For this reason we are taking the word ```index``` during the enumaration
+   e.g:
   ```
-    e.g:
       Temporal interval = 0
   ```
 3 Forming contexts as a sentences of word arrays for each feature
