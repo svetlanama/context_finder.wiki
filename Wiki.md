@@ -1,4 +1,4 @@
-### Contexts retreive
+### Contexts retreiving
 1. Read file
 2. Retreive contexts for the particular feature
 3. Remove stop words
