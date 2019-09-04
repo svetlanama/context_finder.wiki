@@ -130,3 +130,22 @@ we take
 
 ### 5. After the TRAINING
 we have updated W1 and W2 in hidden layers
+
+hidden as a lookup table
+
+e.g:
+Temporal interval and 	[1,1]
+Time            	[1,2]
+
+Example of vectors:
+```
+[-0.6833235  -1.7684081 ]
+[-0.88691086 -1.0209565 ]
+[ 1.030473   -0.21397686]
+[-1.4845121  -0.7505225 ]
+[ 1.2490017   1.8249559 ]
+[-0.6313478  -2.8307536 ]
+[-0.54742086  1.5449145 ]
+[-1.3541288  -0.94264776]
+[-0.5107101  -0.5790962 ]
+```
