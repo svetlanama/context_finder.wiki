@@ -71,16 +71,15 @@ arr_y [y1, y2, y3]
 ```
 example:
 ```
-		  X_train:  [[0. 0. 0. ... 0. 0. 0.]
-		 [0. 0. 0. ... 0. 0. 0.]
-		 ...
-		 [0. 0. 0. ... 0. 0. 0.]]
+X_train:  [[0. 0. 0. ... 0. 0. 0.]
+          [0. 0. 0. ... 0. 0. 0.]
+          ...
+          [0. 0. 0. ... 0. 0. 0.]]
 
-		 Y_train:  [[0. 0. 0. ... 0. 0. 0.]
-		 [0. 0. 0. ... 0. 0. 0.]
-		 ...
-		]
-		 [0. 0. 0. ... 0. 0. 0.]]
+Y_train:  [[0. 0. 0. ... 0. 0. 0.]
+          [0. 0. 0. ... 0. 0. 0.]
+	  ...
+	  [0. 0. 0. ... 0. 0. 0.]]
 ```
 
 
@@ -95,7 +94,7 @@ EMBEDDING_DIM = 2
     b) setup b1 = bias
     c) put ```w1 * b1``` in tensorflow
 
-hidden layer represents word vector
+hidden layer represents word vector (TODO)
 ```
 hidden_layer W1:  <tf.Variable 'Variable:0' shape=(772, 2) dtype=float32_ref>
 hidden_layer b1:  <tf.Variable 'Variable_1:0' shape=(1,) dtype=float32_ref>
