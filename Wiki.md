@@ -123,3 +123,5 @@ we take
    Time              -  target in output layer (neighbour)
 ```
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/output_layer.png" width="600">
+4. TRAINING
+<img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/training.png" width="600">
