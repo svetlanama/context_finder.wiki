@@ -63,11 +63,12 @@ forming table of data[rows x cols] e.g:
        	e.g:
 ```
 x: [1, 0, 0, 0] - input  - data[0]['input']
-y: [0, 1, 0,0] - neigbour - data[0]['label']
+y: [0, 1, 0, 0] - neigbour - data[0]['label']
 
 arr_x [x1, x2, x3]
 arr_y [y1, y2, y3]
 ```
+example:
 ```
 		  X_train:  [[0. 0. 0. ... 0. 0. 0.]
 		 [0. 0. 0. ... 0. 0. 0.]
@@ -83,14 +84,15 @@ arr_y [y1, y2, y3]
 
 
 2. Build **HIDDEN layer** (linear neuron)
-2.1. Set word embedding dimension => will be 2 dimension for 2D visualization
+
+2.1 Set word embedding dimension => will be 2 dimension for 2D visualization
 EMBEDDING_DIM = 2
 
 
 2.2
     a) setup w1
     b) setup b1 = bias
-    c) put w1 * b1 in tensorflow
+    c) put ```w1 * b1``` in tensorflow
 
 hidden layer represents word vector
 ```
