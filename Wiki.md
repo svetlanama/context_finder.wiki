@@ -123,5 +123,10 @@ we take
    Time              -  target in output layer (neighbour)
 ```
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/output_layer.png" width="600">
-4. TRAINING
+
+### 4. TRAINING
+
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/training.png" width="600">
+
+### 5. After the TRAINING
+we have updated W1 and W2 in hidden layers
