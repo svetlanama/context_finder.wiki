@@ -86,13 +86,18 @@ Y_train:  [[0. 0. 0. ... 0. 0. 0.]
 2. Build **HIDDEN layer** (linear neuron)
 
 2.1 Set word embedding dimension => will be 2 dimension for 2D visualization
+
 EMBEDDING_DIM = 2
 
 
 2.2
-    a) setup w1
-    b) setup b1 = bias
-    c) put ```w1 * b1``` in tensorflow
+
+a) setup w1
+
+b) setup b1 = bias
+
+c) put ```w1 * b1``` in tensorflow
+
 
 hidden layer represents word vector (TODO)
 ```
