@@ -106,3 +106,19 @@ hidden_layer b1:  <tf.Variable 'Variable_1:0' shape=(1,) dtype=float32_ref>
 hidden_layer:  Tensor("Add:0", shape=(?, 2), dtype=float32)
 ```
 
+3. Build OUTPUT layer (softmax)
+a) setup w2
+b) setup b2 = bias
+which valculate the prediction of similarity between words
+
+TODO: understand how they are working on deep level
+softmax
+optimizer: gradient descend (back propagation + cross entropy)
+
+
+e.g:
+```
+we take
+   Temporal interval -  word to input
+   Time              -  target in output layer (neibour)
+```
