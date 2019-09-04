@@ -110,8 +110,10 @@ b) setup b2 = bias
 which valculate the prediction of similarity between words
 
 TODO: understand how they are working on deep level
-softmax
-optimizer: gradient descend (back propagation + cross entropy)
+
+- softmax (function or optimizer)
+
+- optimizer: gradient descend (back propagation + cross entropy)
 
 
 e.g:
