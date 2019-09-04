@@ -122,3 +122,4 @@ we take
    Temporal interval -  word to input
    Time              -  target in output layer (neibour)
 ```
+<img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/output_layer.png" width="600">
