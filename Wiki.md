@@ -91,13 +91,11 @@ EMBEDDING_DIM = 2
 
 
 2.2
-
+```
 a) setup w1
-
-b) setup b1 = bias
-
+b) setup b1 (bias)
 c) put ```w1 * b1``` in tensorflow
-
+```
 
 hidden layer represents word vector (TODO)
 ```
