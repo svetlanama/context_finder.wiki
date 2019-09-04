@@ -137,8 +137,10 @@ we have updated W1 and W2 in hidden layers
 hidden as a lookup table
 
 e.g:
+```
 Temporal interval and 	[1,1]
 Time            	[1,2]
+```
 
 Example of vectors:
 ```
