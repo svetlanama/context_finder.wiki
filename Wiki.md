@@ -12,7 +12,7 @@ e.g:
  return Token( term=replace_term_phrase_with_dash(token.term), #token.term,
         value=token.value,
         convergence=token.convergence,
-        contexts=contexts) // contexts is array of contextxs
+        contexts=contexts) // contexts is array of contexts
 ````
 
 ### Prepare  words and related context arrays:
