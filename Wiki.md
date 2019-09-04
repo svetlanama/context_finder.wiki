@@ -37,7 +37,7 @@ e.g:
    ]
 ```
 
-### Prepare Data: feature and neighbors:
+### Prepare Data: (feature and neighbors)
 1. Define **WINDOW_SIZE** - the amount of nearest words for the particular feature
 e.g: ```WINDOW_SIZE = 2```
 2. Form data array: finding by 2 neigbour(2 left, 2 right) from sentences array for particular word from words array
@@ -47,6 +47,51 @@ e.g: ```WINDOW_SIZE = 2```
 
 3. Form table
 forming table of data[rows x cols] e.g:
+```
       input(word) label(neighbor)
 0     Department    Computer
 1     Department    Science
+```
+
+
+### Define Tensorflow Graph
+1.  Build INPUT layer
+      a) Build ONE_HOT_DIM vector (Encoding) - dimension is the size if words array
+      encoding vectors like [0 1 0 0 0 0 0 ]
+       	e.g:
+	   	x: [1, 0, 0, 0] - input  - data[0]['input']
+	   	y: [0, 1, 0,0] - neigbour - data[0]['label']
+
+		arr_x [x1, x2, x3]
+		arr_y [y1, y2, y3]
+		```
+		  X_train:  [[0. 0. 0. ... 0. 0. 0.]
+		 [0. 0. 0. ... 0. 0. 0.]
+		 ...
+		 [0. 0. 0. ... 0. 0. 0.]]
+
+		 Y_train:  [[0. 0. 0. ... 0. 0. 0.]
+		 [0. 0. 0. ... 0. 0. 0.]
+		 ...
+		]
+		 [0. 0. 0. ... 0. 0. 0.]]
+		```
+
+
+2. Build HIDDEN layer (linear neuron)
+2.1. Set word embedding dimension => will be 2 dimension for 2D visualization
+EMBEDDING_DIM = 2
+
+
+2.2
+    a) setup w1
+    b) setup b1 = bias
+    c) put w1 * b1 in tensorflow
+
+hidden layer represents word vector
+```
+hidden_layer W1:  <tf.Variable 'Variable:0' shape=(772, 2) dtype=float32_ref>
+hidden_layer b1:  <tf.Variable 'Variable_1:0' shape=(1,) dtype=float32_ref>
+hidden_layer:  Tensor("Add:0", shape=(?, 2), dtype=float32)
+```
+
