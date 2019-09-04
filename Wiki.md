@@ -174,4 +174,4 @@ Distance:
 - Use previously obtained scores
 
 - Understand hidden layer at deep layer and how we obtain w1 and w2
-- how softmax and backpropagation works
+- How softmax and backpropagation works
