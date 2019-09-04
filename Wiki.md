@@ -158,9 +158,20 @@ Example of vectors:
 ### Example of result
 
 Similar to word ```temporal_types```:
+```
+WINDOW_SIZE = 2
+iteration = 20000
+```
 
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/temporal_types_2D.png" width="600">
 
 Distance:
 
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/temporal_types_distance.png" width="300">
+
+
+### TODO:
+- Use previously obtained scores
+
+- Understand hidden layer at deep layer and how we obtain w1 and w2
+- how softmax and backpropagation works
