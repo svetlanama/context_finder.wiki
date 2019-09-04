@@ -120,6 +120,6 @@ e.g:
 ```
 we take
    Temporal interval -  word to input
-   Time              -  target in output layer (neibour)
+   Time              -  target in output layer (neighbour)
 ```
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/output_layer.png" width="600">
