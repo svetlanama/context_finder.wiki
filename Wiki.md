@@ -15,6 +15,7 @@ e.g:
         contexts=contexts) // contexts is array of contexts
 ````
 
+
 ### Prepare  words and related context arrays:
 1. Grab all words from contexts to 1 big array
 2. Perform word (Encoding): means represent word as int,
@@ -37,7 +38,9 @@ e.g:
    ]
 ```
 
+
 ### Prepare Data: (feature and neighbors)
+
 1. Define **WINDOW_SIZE** - the amount of nearest words for the particular feature
 e.g: ```WINDOW_SIZE = 2```
 2. Form data array: finding by 2 neigbour(2 left, 2 right) from sentences array for particular word from words array
@@ -89,7 +92,6 @@ Y_train:  [[0. 0. 0. ... 0. 0. 0.]
 
 EMBEDDING_DIM = 2
 
-
 2.2
 ```
 a) setup w1
@@ -124,6 +126,7 @@ we take
 ```
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/output_layer.png" width="600">
 
+
 ### 4. TRAINING
 
 <img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/training.png" width="600">
@@ -149,3 +152,13 @@ Example of vectors:
 [-1.3541288  -0.94264776]
 [-0.5107101  -0.5790962 ]
 ```
+
+### Example of result
+
+Similar to word ```temporal_types```:
+
+<img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/temporal_types_2D.png" width="600">
+
+Distance:
+
+<img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/temporal_types_distance.png" width="600">
