@@ -58,9 +58,10 @@ forming table of data[rows x cols] e.g:
 
 1.  Build **INPUT layer**
 
- a) Build ONE_HOT_DIM vector (Encoding) - dimension is the size if words array
+Build ONE_HOT_DIM vector (Encoding) - dimension is the size if words array
       encoding vectors like [0 1 0 0 0 0 0 ]
-       	e.g:
+       	
+e.g:
 ```
 x: [1, 0, 0, 0] - input  - data[0]['input']
 y: [0, 1, 0, 0] - neigbour - data[0]['label']
