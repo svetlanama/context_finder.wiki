@@ -55,16 +55,20 @@ forming table of data[rows x cols] e.g:
 
 
 ### Define Tensorflow Graph
-1.  Build INPUT layer
-      a) Build ONE_HOT_DIM vector (Encoding) - dimension is the size if words array
+
+1.  Build **INPUT layer**
+
+ a) Build ONE_HOT_DIM vector (Encoding) - dimension is the size if words array
       encoding vectors like [0 1 0 0 0 0 0 ]
        	e.g:
-	   	x: [1, 0, 0, 0] - input  - data[0]['input']
-	   	y: [0, 1, 0,0] - neigbour - data[0]['label']
+```
+x: [1, 0, 0, 0] - input  - data[0]['input']
+y: [0, 1, 0,0] - neigbour - data[0]['label']
 
-		arr_x [x1, x2, x3]
-		arr_y [y1, y2, y3]
-		```
+arr_x [x1, x2, x3]
+arr_y [y1, y2, y3]
+```
+```
 		  X_train:  [[0. 0. 0. ... 0. 0. 0.]
 		 [0. 0. 0. ... 0. 0. 0.]
 		 ...
@@ -75,10 +79,10 @@ forming table of data[rows x cols] e.g:
 		 ...
 		]
 		 [0. 0. 0. ... 0. 0. 0.]]
-		```
+```
 
 
-2. Build HIDDEN layer (linear neuron)
+2. Build **HIDDEN layer** (linear neuron)
 2.1. Set word embedding dimension => will be 2 dimension for 2D visualization
 EMBEDDING_DIM = 2
 
