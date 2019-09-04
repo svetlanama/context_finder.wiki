@@ -111,7 +111,7 @@ a) setup w2
 b) setup b2 = bias
 which valculate the prediction of similarity between words
 
-TODO: understand how they are working on deep level
+TODO: understand how they are working at deep level
 
 - softmax (function or optimizer)
 
@@ -161,4 +161,4 @@ Similar to word ```temporal_types```:
 
 Distance:
 
-<img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/temporal_types_distance.png" width="600">
+<img src="https://github.com/svetlanama/context_finder/blob/file-reading-another-approach/wiki/temporal_types_distance.png" width="300">
