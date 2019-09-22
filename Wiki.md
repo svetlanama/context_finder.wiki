@@ -57,7 +57,7 @@ forming table of data[rows x cols] e.g:
 ```
 
 
-### Define Tensorflow Graph
+### Determine Tensorflow Graph
 
 1.  Build **INPUT layer**
 
